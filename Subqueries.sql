@@ -1,0 +1,7 @@
+SELECT Name
+FROM Students
+WHERE CGPA >
+(
+SELECT AVG(CGPA)
+FROM Students
+);

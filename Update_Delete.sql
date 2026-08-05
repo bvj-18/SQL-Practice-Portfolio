@@ -1,0 +1,6 @@
+UPDATE Students
+SET CGPA=9.2
+WHERE StudentID=101;
+
+DELETE FROM Students
+WHERE StudentID=103;

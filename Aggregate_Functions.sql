@@ -1,0 +1,7 @@
+SELECT COUNT(*) FROM Students;
+
+SELECT AVG(CGPA) FROM Students;
+
+SELECT MAX(CGPA) FROM Students;
+
+SELECT MIN(CGPA) FROM Students;

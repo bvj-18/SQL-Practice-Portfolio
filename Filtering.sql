@@ -1,0 +1,8 @@
+SELECT * FROM Students
+WHERE CGPA > 8.5;
+
+SELECT * FROM Students
+ORDER BY CGPA DESC;
+
+SELECT DISTINCT Department
+FROM Students;
